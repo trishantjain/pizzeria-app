@@ -1,38 +1,139 @@
-.App {
-  text-align: center;
+body {
+  background-color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.main-content {
+  min-height: 80vh;
+  flex: 1;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.navbar {
+  background-color: #000000 !important;
+  padding: 15px 0;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.navbar-brand {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  font-family: "Brush Script MT", cursive;
+  font-size: 1.8rem;
+}
+
+.nav-link {
+  color: #aaaaaa !important;
+  font-weight: 500;
+  margin-left: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff !important;
+}
+
+.veg-icon {
+  width: 15px;
+  height: 15px;
+  background-color: green;
+  border: 1px solid #ccc;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.nonveg-icon {
+  width: 15px;
+  height: 15px;
+  background-color: red;
+  border: 1px solid #ccc;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  color: orange;
+  font-size: 0.9rem;
+  border-top: 1px solid #eee;
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.navbar-logo {
+  width: 100px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 10px;
+  margin-left: 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.error-message {
+  color: #dc3545;
+  padding: 15px;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  margin: 20px 0;
+}
+
+.pizza-type {
+  font-size: 0.8rem;
+}
+
+.pizza-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.cart-item-image {
+  height: 80px;
+  width: 80px;
+  object-fit: cover;
+}
+
+.quantity-control {
+  width: 100px;
+}
+
+.selected-pizza-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 12px;
+}
+
+.ingredient-image-cell {
+  width: 100px;
+}
+
+.ingredient-image {
+  object-fit: contain;
+}
+
+.checkbox-cell {
+  width: 100px;
+}
+
+.total-cost {
+  max-width: 300px;
 }
