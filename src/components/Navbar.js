@@ -1,9 +1,12 @@
 import React from 'react';
-import {Link} from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import logo from '../assets/logo.jpeg'
 import './Navbar.css'
+import { useCart } from '../context/CartContext';
 
 export default function Navbar() {
+    const { cartCount } = useCart();
+
     return (
         <nav className="navbar">
             <div className="nav-left">
@@ -16,9 +19,16 @@ export default function Navbar() {
                 <Link to="/build">Build Ur Pizza</Link>
             </div>
 
-            <Link to="/cart" className="cart-btn">
-                {/* 🛒 Shopping cart ({cartCount}) */}
-                🛒 Shopping cart
-            </Link>
+            <div className='nav-right'>
+                <Link to="/signup" className="login-btn">
+                    Sign Up
+                </Link>
+                <Link to="/login" className="login-btn">
+                    Login
+                </Link>
+                <Link to="/cart" className="cart-btn">
+                    🛒 Shopping cart ({cartCount})
+                </Link>
+            </div>
         </nav>)
 }
